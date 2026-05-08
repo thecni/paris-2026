@@ -315,9 +315,9 @@
   .comp360-diagram { background: white; border: 1px solid var(--cream2); padding: 1.25rem; margin: 0.5rem 0; }
   .cd-timeline { margin-bottom: 1rem; }
   .cd-tl-label { font-family: var(--mono); font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); margin-bottom: 0.4rem; }
-  .cd-tl-bar { display: flex; height: 28px; border-radius: 3px; overflow: hidden; gap: 2px; }
-  .cd-tl-phase { display: flex; align-items: center; justify-content: center; font-family: var(--mono); font-size: 10px; font-weight: 500; color: white; letter-spacing: 0.04em; gap: 4px; }
-  .cd-tl-phase small { font-size: 9px; opacity: 0.85; margin-left: 3px; }
+  .cd-tl-bar { display: flex; height: 44px; border-radius: 3px; overflow: hidden; gap: 2px; }
+  .cd-tl-phase { display: flex; flex-direction: column; align-items: center; justify-content: center; font-family: var(--mono); font-size: 10px; font-weight: 500; color: white; letter-spacing: 0.04em; gap: 2px; padding: 2px 4px; text-align: center; }
+  .cd-tl-phase small { font-size: 9px; opacity: 0.85; }
   .cd-timeline .cd-prep { background: #7c5cbf; }
   .cd-timeline .cd-dose { background: #f0a500; }
   .cd-timeline .cd-post { background: #4caf7d; }
@@ -359,11 +359,12 @@
   .cd-detail { font-size: 0.83rem; line-height: 1.65; }
   .cd-detail-title { font-weight: 600; font-size: 0.85rem; margin-bottom: 0.4rem; }
   .cd-detail ol { padding-left: 1.2rem; margin: 0; }
-  @media (max-width: 640px) { .cd-detail-grid { grid-template-columns: 1fr; } }
+  @media (max-width: 640px) { .cd-detail-grid { grid-template-columns: 1fr; } .contact-grid { grid-template-columns: 1fr !important; } .clarify-grid { grid-template-columns: 1fr !important; } }
 
 
   .persp-detail-rows { padding: 0.75rem 1rem; }
   .persp-detail-row { display: grid; grid-template-columns: 140px 1fr; gap: 0.5rem; padding: 0.45rem 0; border-bottom: 1px solid var(--cream2); font-size: 0.85rem; line-height: 1.5; }
+  @media (max-width: 640px) { .persp-detail-row { grid-template-columns: 1fr; } .persp-detail-label { margin-bottom: 0.1rem; } .persp-detail-rows { padding: 0.75rem 1.25rem; } }
   .persp-detail-row:last-child { border-bottom: none; }
   .persp-detail-label { font-family: var(--mono); font-size: 0.75rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; padding-top: 0.1rem; }
   .persp-detail-value { color: #333; }
@@ -432,7 +433,7 @@
     <div class="section-num">Contact</div>
     <h2>Get in Touch</h2>
 
-    <div style="display:grid; grid-template-columns:1fr 1fr; gap:1.5rem; margin-top:1.5rem;">
+    <div style="display:grid; grid-template-columns:1fr 1fr; gap:1.5rem; margin-top:1.5rem;" class="contact-grid">
 
       <div class="contact-card" style="background:white; border:1px solid #e8e3d8; padding:1.75rem;">
         <div class="contact-initial" style="width:44px;height:44px;border-radius:50%;background:#111110;color:#e8c84a;font-family:'DM Mono',monospace;font-size:13px;display:flex;align-items:center;justify-content:center;margin-bottom:1rem;">CN</div>
@@ -671,9 +672,9 @@
           <div class="cd-tl-bar">
             <div class="cd-tl-phase cd-prep" style="width:30%">Preparation &nbsp;<small>3–6 wks</small></div>
             <div class="cd-tl-phase" style="width:1%;background:transparent;"></div>
-            <div class="cd-tl-phase cd-dose" style="width:10%">Dosing &nbsp;<small>Day 1</small></div>
+            <div class="cd-tl-phase cd-dose" style="width:18%">Dosing &nbsp;<small>Day 1</small></div>
             <div class="cd-tl-phase" style="width:1%;background:transparent;"></div>
-            <div class="cd-tl-phase cd-post" style="width:58%">Post-dosing &nbsp;<small>Wk 1–12</small></div>
+            <div class="cd-tl-phase cd-post" style="width:50%">Post-dosing &nbsp;<small>Wk 1–12</small></div>
           </div>
           <div class="cd-tl-marks">
             <span>Enroll</span><span>Baseline</span><span>Wk 1</span><span>Wk 3</span><span>Wk 6</span><span>Wk 9</span><span>Wk 12</span>
@@ -921,7 +922,7 @@
       <h3 style="font-size:1rem; font-family:var(--mono); letter-spacing:0.06em; text-transform:uppercase; color:var(--muted); font-weight:500; margin-bottom:1.25rem;">What the Perspectives Clarify</h3>
       <p style="margin-bottom:1.25rem;">The contrast between a drug-centered and a drug-assisted perspective helps explain why Goodwin et al. (2023) and Villiger (2025) assign different roles to similar procedures.</p>
 
-      <div style="display:grid; grid-template-columns:1fr 1fr; gap:1rem; margin-bottom:1.25rem;">
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:1rem; margin-bottom:1.25rem;" class="clarify-grid">
         <div style="border-left:3px solid #5b7fa6; padding-left:1rem;">
           <div style="font-weight:600; margin-bottom:0.35rem;">Goodwin et al. (2023)</div>
           <div style="font-size:0.88rem; color:var(--muted); margin-bottom:0.5rem;">Can be read as closer to a drug-centered perspective:</div>
